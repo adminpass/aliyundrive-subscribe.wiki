@@ -23,7 +23,7 @@ Body:
 }
 ```
 
-流程有个判断，若`msg`不为空，则发送文本通知（链接失效等简介信息）,消息内容引用`msg`;
+流程有个判断，若`msg`不为空，则发送文本通知（链接失效等简洁信息）, 消息内容引用`msg`;
 ![image](https://user-images.githubusercontent.com/7523220/204182449-cf2f4fc7-d0ad-47b4-a780-01d1dd4cd9ce.png)
 ![image](https://user-images.githubusercontent.com/7523220/204182573-7ad67420-f2cf-4abf-a303-d78615974df3.png)
 
