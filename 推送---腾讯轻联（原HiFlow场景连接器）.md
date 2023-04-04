@@ -1,4 +1,4 @@
-### HiFlow场景连接器 https://hiflow.tencent.com
+### 腾讯轻联（原HiFlow场景连接器） https://qinglian.tencent.com
 
 示例：
 Webhook地址：https://api.hiflow.tencent.com/engine/webhook/31/1597044003551531010
@@ -31,7 +31,7 @@ Body:
 
 
 
-**阿里云盘订阅通知** 分享：https://hiflow.tencent.com/share/0sXezEyxdpzCciW5MUgyHXi8E5oo0VOX
+**阿里云盘订阅通知** 分享：https://qinglian.tencent.com/share/0sXezEyxdpzCciW5MUgyHXi8E5oo0VOX/
 
 调整流程节点，支持以下推送
 - 钉钉机器人
