@@ -1,3 +1,3 @@
 - [Emby与Plex媒体库刷新](https://github.com/adminpass/aliyundrive-subscribe/wiki/Emby%E4%B8%8EPlex%E5%AA%92%E4%BD%93%E5%BA%93%E5%88%B7%E6%96%B0)
 - [推送---腾讯轻联（原HiFlow场景连接器）](https://github.com/adminpass/aliyundrive-subscribe/wiki/%E6%8E%A8%E9%80%81---%E8%85%BE%E8%AE%AF%E8%BD%BB%E8%81%94%EF%BC%88%E5%8E%9FHiFlow%E5%9C%BA%E6%99%AF%E8%BF%9E%E6%8E%A5%E5%99%A8%EF%BC%89)
-- [https://github.com/adminpass/aliyundrive-subscribe/wiki/%E5%89%A7%E9%9B%86%E8%AF%86%E5%88%AB%E8%AF%B4%E6%98%8E](https://github.com/adminpass/aliyundrive-subscribe/wiki/%E5%89%A7%E9%9B%86%E8%AF%86%E5%88%AB%E8%AF%B4%E6%98%8E)
+- [剧集识别说明](https://github.com/adminpass/aliyundrive-subscribe/wiki/%E5%89%A7%E9%9B%86%E8%AF%86%E5%88%AB%E8%AF%B4%E6%98%8E)
