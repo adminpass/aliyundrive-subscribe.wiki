@@ -2,3 +2,4 @@
 - [推送---腾讯轻联（原HiFlow场景连接器）](https://github.com/adminpass/aliyundrive-subscribe/wiki/%E6%8E%A8%E9%80%81---%E8%85%BE%E8%AE%AF%E8%BD%BB%E8%81%94%EF%BC%88%E5%8E%9FHiFlow%E5%9C%BA%E6%99%AF%E8%BF%9E%E6%8E%A5%E5%99%A8%EF%BC%89)
 - [剧集识别说明](https://github.com/adminpass/aliyundrive-subscribe/wiki/%E5%89%A7%E9%9B%86%E8%AF%86%E5%88%AB%E8%AF%B4%E6%98%8E)
 - [自定义更新通知推送](https://github.com/adminpass/aliyundrive-subscribe/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%9B%B4%E6%96%B0%E9%80%9A%E7%9F%A5%E6%8E%A8%E9%80%81)(>=V2.8.6)
+- [OpenAPI配置使用](https://github.com/adminpass/aliyundrive-subscribe/wiki/OpenAPI%E9%85%8D%E7%BD%AE%E4%BD%BF%E7%94%A8) (>=V2.9.0)
