@@ -3,3 +3,4 @@
 - [剧集识别说明](https://github.com/adminpass/aliyundrive-subscribe/wiki/%E5%89%A7%E9%9B%86%E8%AF%86%E5%88%AB%E8%AF%B4%E6%98%8E)
 - [自定义更新通知推送](https://github.com/adminpass/aliyundrive-subscribe/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E6%9B%B4%E6%96%B0%E9%80%9A%E7%9F%A5%E6%8E%A8%E9%80%81)(>=V2.8.6)
 - [OpenAPI配置使用](https://github.com/adminpass/aliyundrive-subscribe/wiki/OpenAPI%E9%85%8D%E7%BD%AE%E4%BD%BF%E7%94%A8) (>=V2.9.0)
+- [云盘下载](https://github.com/adminpass/aliyundrive-subscribe/wiki/%E4%BA%91%E7%9B%98%E4%B8%8B%E8%BD%BD)(>=V2.9.1 新增队列)
