@@ -1,6 +1,9 @@
 ### 腾讯轻联（原HiFlow场景连接器） https://qinglian.tencent.com
 
-## 开源替代方案 [n8n](https://n8n.io/integrations/) https://github.com/n8n-io/n8n  
+## 开源iPaaS应用连接器
+* [n8n](https://n8n.io/integrations/)  https://github.com/n8n-io/n8n  
+* [pipedream](https://pipedream.com/explore)  https://github.com/PipedreamHQ/pipedream
+* [ByteChef](https://www.bytechef.io/)  https://github.com/bytechefhq/bytechef  _alpha stage_ 
 
 
 
