@@ -1,12 +1,5 @@
 ### 腾讯轻联（原HiFlow场景连接器） https://qinglian.tencent.com
 
-## 开源iPaaS应用连接器
-* [n8n](https://n8n.io/integrations/)  https://github.com/n8n-io/n8n  
-* [ByteChef](https://www.bytechef.io/)  https://github.com/bytechefhq/bytechef  _alpha stage_ 
-
-***
-
-
 示例：
 Webhook地址：https://api.hiflow.tencent.com/engine/webhook/31/1597044003551531010
 
