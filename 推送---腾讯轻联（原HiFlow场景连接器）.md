@@ -2,7 +2,6 @@
 
 ## 开源iPaaS应用连接器
 * [n8n](https://n8n.io/integrations/)  https://github.com/n8n-io/n8n  
-* [pipedream](https://pipedream.com/explore)  https://github.com/PipedreamHQ/pipedream
 * [ByteChef](https://www.bytechef.io/)  https://github.com/bytechefhq/bytechef  _alpha stage_ 
 
 
